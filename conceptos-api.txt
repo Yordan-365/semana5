@@ -1,0 +1,7 @@
+¿Qué hace esta ruta?
+Repuesta:Recibe un mensaje que le envía el usuario con método POST a /reporte, 
+y le responde confirmando "Reporte recibido" junto con el mismo mensaje.
+
+¿Para qué podria servir en una aplicación comunitaria?
+Respuesta:Para que los vecinos reporten problemas, den sugerencias o envíen avisos. 
+Ej: reportar un bache, una lámpara dañada, o dejar una queja en la junta comunal.

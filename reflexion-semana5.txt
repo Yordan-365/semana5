@@ -1,0 +1,9 @@
+Las APIs ayudan a que las comunidades compartan información de forma organizada porque 
+actúan como un puente entre los vecinos y una base de datos central. Con una API, cada 
+reporte o alerta que envía un usuario a través de una app o formulario queda guardado 
+con fecha, ubicación y categoría, en lugar de perderse en chats de WhatsApp. 
+Esto permite que la junta comunal vea todos los reportes en un solo panel y priorice los 
+más urgentes, como daños o emergencias. Además, las APIs permiten enviar alertas 
+automáticas a todos cuando hay un corte de agua o una reunión. 
+Así la información no se duplica, todos acceden a datos actualizados y el trabajo 
+comunitario es más transparente y eficiente.
